@@ -2,7 +2,7 @@
 
 > **Für Claude (beide Accounts):** Regeln, Entwicklungsstand und „Zuletzt gemacht“ stehen in [WICHTIG.md](WICHTIG.md) – vor jeder Arbeit lesen, danach ergänzen.
 
-Hier liegt nur die spielbare Version von Silesmon (aktuell V1.19).
+Hier liegt nur die spielbare Version von Silesmon (aktuell V1.36).
 
 **Online spielen:** https://silescrow.github.io/SilesmonGithub/
 
